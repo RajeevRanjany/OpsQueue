@@ -1,0 +1,17 @@
+mix/
+.claude/
+CLAUDE.md
+AGENTS.md
+node_modules/
+.next/
+next-env.d.ts
+data/
+*.db
+*.db-wal
+*.db-shm
+.env
+.env*.local
+coverage/
+*.tsbuildinfo
+.DS_Store
+.idea/
